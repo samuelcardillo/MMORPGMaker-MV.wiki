@@ -159,6 +159,11 @@ MMO_Core.socket
 ```
 Contain the socket connection.
 
+```js
+MMO_Core.sendMessage(message) 
+```
+Make the client send a text message. Trigger socket `new_message`.  
+
 ## MMO_Core_Players
 
 ```js
@@ -181,6 +186,22 @@ When called, save current player statistics. (_soon to be replaced for anti-chea
 MMO_Core_Players.getPlayerPos()
 ```
 Return an object containing current `x`, `y` and `mapId` of the player.
+
+```js
+MMO_Core_Players.updateSkin(payload)
+```
+Expect argument containing at least `type` (can be `face`, `battler`, `sprite`). Trigger token `player_update_skin`.
+
+```js
+MMO_Core_Players.refreshPlayerOnMap()
+```
+Send a demand to the server to refresh the player to notify changes to other players on the map. Trigger socket `refresh_player_on_map`.
+
+```js
+MMO_Core_Players.updateBusy(newState)
+```
+Send a new busy state to the server (ex: combat, menu, ...)
+
 
 ## MMO_LoginForm
 
