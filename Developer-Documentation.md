@@ -151,7 +151,65 @@ MMO_Core["socket"].modules["messages"].sendToPlayer(player, username, message);
 Send a message to a specific player (player being the socket object)
 
 # Core functions (client-side)
-To be written
+
+## MMO_Core
+
+```js
+MMO_Core.socket 
+```
+Contain the socket connection.
+
+## MMO_Core_Players
+
+```js
+MMO_Core_Players.Player 
+```
+
+Contain the `player object`. 
+
+```js
+MMO_Core_Players.Players
+```
+Contain an array of connected players on the map ordered by `socketId`. Each object contain the RPG Maker event of the player.  
+
+```js
+MMO_Core_Players.savePlayerStats()
+```
+When called, save current player statistics. (_soon to be replaced for anti-cheat_)
+
+```js
+MMO_Core_Players.getPlayerPos()
+```
+Return an object containing current `x`, `y` and `mapId` of the player.
+
+## MMO_LoginForm
+
+There is no exposed functions for MMO_LoginForm.
+
+## MMO_Overhead
+
+There is no exposed functions for MMO_Overhead
+
+## MMO_ChatBox
+
+```js
+ChatBox.generate()
+```
+
+Generate the chat box.
+
+```js
+ChatBox.toggle()
+```
+
+Toggle the chat box. 
+
+```js
+ChatBox.resize()
+```
+
+Resize the chat box.
+
 
 # Sockets events (server-side)
 To be written
@@ -160,4 +218,11 @@ To be written
 To be written
 
 # Dom events (client-side)
-To be written
+
+``mmorpg_core_lost_connection``
+
+Sent by `MMO_Core.js` in case socket connection is lost.
+
+``refresh_player_on_map (payload)``
+
+Sent by `MMO_Core_Player.js` in case a player is refreshed on the map.
