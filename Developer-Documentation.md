@@ -133,6 +133,11 @@ MMO_Core["socket"].modules["player"].subs["player"].getPlayers(map (optional));
 Return all the connected players in a object where `keys` are `username`. 
 If argument `map` is given (example: `getPlayers("map-2")`), only return the players from given map.
 
+```js
+MMO_Core["socket"].modules["player"].subs["player"].refreshData(player);
+```
+Refresh the data of the player (`playerData`) and emit `refresh_player_data`. `player` is expected to be the socket object.
+
 ### Socket - Module : messages (`/modules/messages.js`)
 
 ```js
@@ -202,6 +207,10 @@ MMO_Core_Players.updateBusy(newState)
 ```
 Send a new busy state to the server (ex: combat, menu, ...)
 
+```js
+MMO_Core_Players.refreshStats()
+```
+Refresh the stats of the player.
 
 ## MMO_LoginForm
 
