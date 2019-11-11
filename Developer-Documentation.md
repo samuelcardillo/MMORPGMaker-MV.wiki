@@ -1,1 +1,163 @@
-To do
+**WARNING : This documentation is not finished and therefore not exhaustive. Many things are still missing and what is here is still subject to changes.**
+
+# Player object
+
+You can access the player object through `playerData`. 
+
+**Note :**
+- `password` is not accessible on client-side. 
+- `permission` and `id` are not stored when client disconnected.
+
+```js
+ { 
+     id: 'a628687c-c163-4444-a877-035e3be58ee1',
+     isBusy: false,
+     mapId: 2,
+     permission: 100,
+     skin:
+      { battlerName: 'Actor1_1',
+        characterIndex: 0,
+        characterName: 'Actor1',
+        faceIndex: 0,
+        faceName: 'Actor1' },
+     stats:
+      { hp: 450,
+        mp: 90,
+        equips: [Array],
+        skills: [Array],
+        level: 1,
+        exp: [Object],
+        gold: 0,
+        items: {},
+        armors: {},
+        weapons: {} },
+     switches: [Array],
+     username: 'someUsername',
+     password: 'someHashedPassword'
+     x: 13,
+     y: 10
+  }
+```
+
+
+# Core functions (server-side)
+
+Each core functions can be access through `MMO_Core` followed by the core part called, example : `MMO_Core["database"]`.
+
+## Database (`/core/database.js`)
+
+```js
+MMO_Core["database"].SERVER_CONFIG
+```
+Variable containing the server configuration (including offline maps & global switches)
+
+```js
+MMO_Core["database"].registerUser({username: "", password: ""}, callback)
+```
+
+Register a user. Function takes an object with `username`. 
+
+**Note :** If you set `passwordRequired` to `true`, the function will expect a password too in the object.
+
+```js
+MMO_Core["database"].findUser({username: ""}, callback)
+```
+Find a user by its `username`. Function takes an object with `username` filled.
+
+```js
+MMO_Core["database"].findUserById(userId, callback)
+```
+Find a user by its `UUID`.
+
+```js
+MMO_Core["database"].savePlayer(playerData, callback)
+```
+Save player.
+**Note :** `playerData` can be WHATEVER, only the username is required. Example, to just put a new level without affecting the rest of the player object : 
+`MMO_Core["database"].savePlayer({username: "someUser", stats: {level: 10}})`
+
+```js
+MMO_Core["database"].reloadConfig(callback)
+```
+
+```js
+MMO_Core["database"].saveConfig()
+```
+
+## Security (`/core/security.js`)
+
+```js
+MMO_Core["security"].createLog(message)
+```
+Create a log in the server. It is based on `MMO_Core["security"].debugVerbose`. 
+- 1 : No logs.
+- 2 : Only logs in the server console.
+- 3 : Logs in server console & .log file.
+
+```js
+MMO_Core["security"].hashPassword(password)
+```
+Return the password hashed with SHA-256 + SALT (salt can be changed in `security.js`)
+
+## Socket (`/core/socket.js`)
+
+The socket core integrate modules that can be accessed by `.modules`, example : `MMO_Core["socket`].modules["player"]`
+
+The modules can integrate sub modules that can be access by `.subs`, example : `MMO_Core["socket`].modules["player"].subs["auth"]`
+
+```
+MMO_Core["socket"].socketConnection
+```
+Variable containing the `io` connection.
+
+```js
+MMO_Core["socket"].loadModules(path, isSub);
+```
+Load all the modules from a specific path. 
+
+**Note :** `isSub` should always be equal to `true`.
+
+```js
+MMO_Core["socket"].getConnectedSocket(map (optional));
+```
+Return all the connected sockets in a object where `keys` are `socketId`. 
+If argument `map` is given (example: `getConnectedSocket("map-2")`), only return the sockets from given map.
+
+
+
+### Socket - Module : player - sub-module : player (`/modules/player/player.js`)
+
+```js
+MMO_Core["socket"].modules["player"].subs["player"].getPlayers(map (optional));
+```
+Return all the connected players in a object where `keys` are `username`. 
+If argument `map` is given (example: `getPlayers("map-2")`), only return the players from given map.
+
+### Socket - Module : messages (`/modules/messages.js`)
+
+```js
+MMO_Core["socket"].modules["messages"].sendToMap(map, username, message);
+```
+Send a message to every players on given map (example: `map-2`). 
+
+```js
+MMO_Core["socket"].modules["messages"].sendToAll(username, message);
+```
+Send a message to every players on the game.
+
+```js
+MMO_Core["socket"].modules["messages"].sendToPlayer(player, username, message);
+```
+Send a message to a specific player (player being the socket object)
+
+# Core functions (client-side)
+To be written
+
+# Sockets events (server-side)
+To be written
+
+# Sockets events (client-side)
+To be written
+
+# Dom events (client-side)
+To be written
