@@ -44,6 +44,35 @@ You can access the player object through `playerData`.
 
 Each core functions can be access through `MMO_Core` followed by the core part called, example : `MMO_Core["database"]`.
 
+## Game data (`/core/gamedata.js`)
+
+This module is an optional module. It will only load if the correct path is given to it and will populate itself with all the database from the game : maps, events, ... For the moment, it doesn't do anything else than exposing those data but it will be used in the future for NPC movements synchronization, live map editing, ...
+
+```js
+MMO_Core["gamedata"].path
+```
+Variable containing path to the game. Default : `../../`
+```js
+MMO_Core["gamedata"].loaded
+```
+Variable containing stating if the module has loaded successfully or not. Return a Boolean.
+
+```js
+MMO_Core["gamedata"].data
+```
+Variable containing an object of each data in JSON. Example : `MMO_Core["gamedata"].data["Map001"]`.
+
+```js
+MMO_Core["gamedata"].reloadData(callback)
+```
+Reload the game files in `MMO_Core["gamedata"].data`. Callback is returned when finished.
+
+```js
+MMO_Core["gamedata"].saveData(dataName)
+```
+Save the JSON data back to the file. `dataName` is a string (example : `Map001`)
+
+
 ## Database (`/core/database.js`)
 
 ```js
