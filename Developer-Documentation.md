@@ -170,9 +170,9 @@ Refresh the data of the player (`playerData`) and emit `refresh_player_data`. `p
 ### Socket - Module : messages (`/modules/messages.js`)
 
 ```js
-MMO_Core["socket"].modules["messages"].sendToMap(map, username, message);
+MMO_Core["socket"].modules["messages"].sendToMap(String map, String username, String message, String senderId (optional));
 ```
-Send a message to every players on given map (example: `map-2`). 
+Send a message to every players on given map (example: `map-2`). `senderId` is optional but should be a `socketId`.  
 
 ```js
 MMO_Core["socket"].modules["messages"].sendToAll(username, message);
