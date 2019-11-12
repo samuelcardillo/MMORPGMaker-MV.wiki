@@ -189,12 +189,18 @@ Send a message to a specific player (player being the socket object)
 ## MMO_Core
 
 ```js
-MMO_Core.socket 
+MMO_Core.socket = Object
 ```
 Contain the socket connection.
 
 ```js
-MMO_Core.sendMessage(message) 
+MMO_Core.allowTouch = Boolean
+```
+If touch (mobile) is allowed or not. Default is at `true`. **Note:** HTML interfaces are unresponsive if at `true`.
+
+
+```js
+MMO_Core.sendMessage(String) 
 ```
 Make the client send a text message. Trigger socket `new_message`.  
 
