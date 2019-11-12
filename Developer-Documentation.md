@@ -240,13 +240,6 @@ ChatBox.resize()
 
 Resize the chat box.
 
-
-# Sockets events (server-side)
-To be written
-
-# Sockets events (client-side)
-To be written
-
 # Dom events (client-side)
 
 ``mmorpg_core_lost_connection``
@@ -256,3 +249,76 @@ Sent by `MMO_Core.js` in case socket connection is lost.
 ``refresh_player_on_map (payload)``
 
 Sent by `MMO_Core_Player.js` in case a player is refreshed on the map.
+
+# Sockets emit (server-side)
+```js
+new_message(string)
+```
+```js
+login_success({msg: object})
+```
+```js
+login_error({msg: string})
+```
+```js
+map_joined({id: string, playerData: object})
+```
+```js
+map_exited(string)
+```
+```js
+player_update_switch({switchId: key, value: boolean})
+```
+```js
+refresh_players_position(string)
+```
+```js
+refresh_player_on_map({id: string, playerData: object})
+```
+```js
+refresh_player_data(object)
+```
+```js
+player_moving(object)
+```
+```js
+player_respawn({mapId: integer, x: integer, y: integer})
+```
+
+# Sockets emit (client-side)
+```js
+player_update_skin(object)
+```
+```js
+refresh_players_position({id: string, playerData: object})
+```
+```js
+refresh_player_on_map()
+```
+```js
+player_update_busy(string)
+```
+```js
+player_update_stats(object)
+```
+```js
+map_joined(object)
+```
+```js
+player_moving(object)
+```
+```js
+player_update_switches(object)
+```
+```js
+player_global_switch_check({switchId: key, value: boolean})
+```
+```js
+player_dead()
+```
+```js
+new_message(string)
+```
+```js
+login(object)
+```
