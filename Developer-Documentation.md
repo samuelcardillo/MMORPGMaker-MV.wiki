@@ -167,6 +167,14 @@ MMO_Core["socket"].modules["player"].subs["player"].refreshData(player);
 ```
 Refresh the data of the player (`playerData`) and emit `refresh_player_data`. `player` is expected to be the socket object.
 
+### Socket - Module : messages (`/modules/party.js`)
+
+```js
+MMO_Core["socket"].modules["player"].subs["player"].refreshData(player);
+```
+Refresh the data of the player (`playerData`) and emit `refresh_player_data`. `player` is expected to be the socket object.
+
+
 ### Socket - Module : messages (`/modules/messages.js`)
 
 ```js
@@ -175,14 +183,20 @@ MMO_Core["socket"].modules["messages"].sendToMap(String map, String username, St
 Send a message to every players on given map (example: `map-2`). `senderId` is optional but should be a `socketId`.  
 
 ```js
-MMO_Core["socket"].modules["messages"].sendToAll(username, message);
+MMO_Core["socket"].modules["messages"].sendToAll(String username, String message);
 ```
 Send a message to every players on the game.
 
 ```js
-MMO_Core["socket"].modules["messages"].sendToPlayer(player, username, message);
+MMO_Core["socket"].modules["messages"].sendToPlayer(Object player, String username, String message);
 ```
 Send a message to a specific player (player being the socket object)
+
+```js
+MMO_Core["socket"].modules["messages"].sendToParty(String partyName, String username, String message);
+```
+Send a message to a specific party.
+
 
 # Core functions (client-side)
 
