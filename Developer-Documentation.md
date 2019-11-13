@@ -167,7 +167,7 @@ MMO_Core["socket"].modules["player"].subs["player"].refreshData(player);
 ```
 Refresh the data of the player (`playerData`) and emit `refresh_player_data`. `player` is expected to be the socket object.
 
-### Socket - Module : messages (`/modules/party.js`)
+### Socket - Module : player - sub-module : party (`/modules/player/party.js`)
 
 ```js
 MMO_Core["socket"].modules["player"].subs["party"].getPartyLeader(String partyName);
