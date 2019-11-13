@@ -192,7 +192,7 @@ Disband a party and eject every players out of it.
 ```js
 MMO_Core["socket"].modules["player"].subs["party"].refreshPartyData(String partyName);
 ```
-Refresh the data the parties by sending an `Object` where keys are `usernames` and contain the `player object` of each party members.
+Refresh the data the parties by emitting the socket event `refresh_party_data` with an `Object` where keys are `usernames` and contain the `player object` of each party members.
 
 
 ### Socket - Module : messages (`/modules/messages.js`)
