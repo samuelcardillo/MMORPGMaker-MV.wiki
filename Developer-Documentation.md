@@ -170,9 +170,29 @@ Refresh the data of the player (`playerData`) and emit `refresh_player_data`. `p
 ### Socket - Module : messages (`/modules/party.js`)
 
 ```js
-MMO_Core["socket"].modules["player"].subs["player"].refreshData(player);
+MMO_Core["socket"].modules["player"].subs["party"].getPartyLeader(String partyName);
 ```
-Refresh the data of the player (`playerData`) and emit `refresh_player_data`. `player` is expected to be the socket object.
+Return the `socket object` of the party leader (including known `playerData`).
+
+```js
+MMO_Core["socket"].modules["player"].subs["party"].joinParty(Object joiner, Object joinee);
+```
+Makes `joiner` join the party of `joinee`.
+
+```js
+MMO_Core["socket"].modules["player"].subs["party"].leaveParty(Object leaver);
+```
+Makes `leaver` leave a party. Note: If party host, the function `disbandParty` will be called.
+
+```js
+MMO_Core["socket"].modules["player"].subs["party"].disbandParty(String partyName);
+```
+Disband a party and eject every players out of it.
+
+```js
+MMO_Core["socket"].modules["player"].subs["party"].refreshPartyData(String partyName);
+```
+Refresh the data the parties by sending an `Object` where keys are `usernames` and contain the `player object` of each party members.
 
 
 ### Socket - Module : messages (`/modules/messages.js`)
