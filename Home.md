@@ -12,6 +12,8 @@ MMOMV is currently pre-version 1 and, therefore, subject to many changes. Some a
 
 Also, the developer documentations is under complete rewriting to increase its readability and accuracy with the latest updates.
 
+Don't forget to read the [Frequently Asked Questions](https://github.com/samuelcardillo/MMORPGMaker-MV/wiki/Frequently-Asked-Questions) page.
+
 ## Makers documentation
 
  1. [Setup your project](https://github.com/samuelcardillo/MMORPGMaker-MV/wiki/%5BMakers%5D-Setup-your-project)
