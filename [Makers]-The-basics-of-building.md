@@ -60,6 +60,8 @@ RPG Maker MV can interact with party members the same way it would for a single 
 
 **Note: If you change something on any other hero than hero 1, it will not affect the party member.**
 
+People can join anyone which will automatically create a party. A player can not join someone who is already in a party and not a party leader. Players can also not join the host of a party if he is in combat. Names of party members are displayed in blue.
+
 ### Combat in party
 
 When a party member get in a combat, his face will become transparent in the menu. All party members on the same map than the person who engaged the combat will be instantly in the battle. Any party members that join the map later on will automatically join the combat too. _It is totally possible for other party members to engage combats on other maps in the same time_.
@@ -68,13 +70,21 @@ During a combat, only the combat initiator has the right to escape the fight - w
 
 ***
 
+## NPCs names
+
+To give names to your NPCs, MMOMV comes with `MMO_Overhead` which handles the basics for players as well as NPCs. Inspired by the Yanfly mini label event, you simply need to add a comment to your event. `MMO_Overhead` can also colorize the name of the NPC if he is a quest. 
+
+* `<Name: [name]>` : Will write the name over the NPC
+* `<Is Quest>` : Will colorize the name in yellow
+
+***
 # The rules
 
 In resume, to make sure your game works correctly, you have to make sure your game :
 
-1. Use the first hero (id: 1) and ONLY him as player in the group
-2. Never ask the player to change its name through RPG Maker MV
-3. Never add new members to the party
-4. Make sure to deactivate the fact that team members can be seen following the player
+1. Use the first hero (id: 1) and ONLY him as player in the group.
+2. Never ask the player to change its name through RPG Maker MV.
+3. Never add new members to the party.
+4. Make sure to deactivate the fact that team members can be seen following the player.
 
 If you encounter any problems, please feel free to join [MMOMV official Discord server](https://discord.gg/GVqyAwp)`.
