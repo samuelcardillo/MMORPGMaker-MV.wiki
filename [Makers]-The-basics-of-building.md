@@ -62,6 +62,8 @@ RPG Maker MV can interact with party members the same way it would for a single 
 
 People can join anyone which will automatically create a party. A player can not join someone who is already in a party and not a party leader. Players can also not join the host of a party if he is in combat. Names of party members are displayed in blue.
 
+**Note:** For the moment, full parties are not shown. This is an incoming feature.
+
 ### Combat in party
 
 When a party member get in a combat, his face will become transparent in the menu. All party members on the same map than the person who engaged the combat will be instantly in the battle. Any party members that join the map later on will automatically join the combat too. _It is totally possible for other party members to engage combats on other maps in the same time_.
