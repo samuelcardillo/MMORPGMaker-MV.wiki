@@ -21,6 +21,8 @@ Once everything is installed, you are already ready to go! To get MMOMV fully op
 
 Open the first command terminal and head to the `server` folder then write `rethinkdb`. As easy as that! The terminal should give you a quick answer and tells you that YAY, its alive! 
 
+**Note:** To head to the `server` folder with the command terminal, write `cd pathtotheserverfolder` then press enter. Of course, replace the sentence by the path to the `server` folder.
+
 ![](https://i.ibb.co/C7nHz83/rethinkdb2.png)
 
 Then open the second command terminal and head again to the `server` folder then write `npm i`, it will start some download and populate the folder with some additional files. At the end, just write `node mmo.js`, at that moment the server will detect that it is your first time launching it and will create every tables and data necessary, with love <3.
