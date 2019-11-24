@@ -10,14 +10,13 @@ Once the server is running, you can start your web browser and head to `http://l
 
 ## What is what ? 
 
-
-
-Once connected, you will be greeted by the news dashboard which will keep you in the loop of MMOMV improvements and changes. Also, under the beautiful project logo, there is 4 buttons : 
+Once connected, you will be greeted by the news dashboard which will keep you in the loop of MMOMV improvements and changes. Also, under the beautiful project logo, there is 5 buttons : 
 
 1. Home : Basically the news dashboard. Once you have seen its content, you're good to go!
-2. Players : See and manage existing users
-3. Server : Manage existing server configurations
-4. Help : A quick access to this documentation!
+2. Players : See and manage existing users.
+3. Banks : See and manage existing banks.
+4. Server : Manage existing server configurations.
+5. Help : A quick access to this documentation!
 
 All of them will give you access to a different management interface.  
 
@@ -30,6 +29,12 @@ The players interface is divided in two parts : the existing players list and th
 The player management interface allow you to see its current inventory, skills as well a character stats, switches status and variables values - giving you an easy access to understanding who is where in the game lore. By clicking the little pen icon next to the username, a popup will open allowing to modify certain information including the permission and the username.
 
 **Note:** If you change anything about a specific account, make sure this person is disconnected else the changes will not be taken by MMOMV engine. 
+
+### Banks
+
+The banks management parts makes you see the existing banks along their type (global or local). It allows you to create and delete banks as well.
+
+![](https://i.ibb.co/C9Rz1fV/Untitled.png)
 
 ### Server
 
