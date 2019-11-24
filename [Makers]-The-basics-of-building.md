@@ -38,6 +38,8 @@ Global variables are shared by the entire server as well new players meaning tha
 
 Like almost everything in MMOMV, banks have a local and global version. The way to call a bank is to write `MMO_Core_Bank.open("nameofthebank")` as a script in the event that trigger the bank opening. Replace `nameofthebank` by the name of the bank you have set on the [administration interface](https://github.com/samuelcardillo/MMORPGMaker-MV/wiki/%5BMakers%5D-Use-the-admin-interface). Players can deposit and withdraw both items and gold.
 
+![](https://i.ibb.co/t3nDKh8/Untitled.png)
+
 ### Local banks
 
 Local banks allows players to have their own "account", seeing only the content they have deposited themselves, like a normal bank. 
