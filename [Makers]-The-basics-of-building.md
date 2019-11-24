@@ -34,6 +34,20 @@ Global variables are shared by the entire server as well new players meaning tha
 
 ***
 
+## The banks
+
+Like almost everything in MMOMV, banks have a local and global version. The way to call a bank is to write `MMO_Core_Bank.open("nameofthebank")` as a script in the event that trigger the bank opening. Replace `nameofthebank` by the name of the bank you have set on the [administration interface](https://github.com/samuelcardillo/MMORPGMaker-MV/wiki/%5BMakers%5D-Use-the-admin-interface). Players can deposit and withdraw both items and gold.
+
+### Local banks
+
+Local banks allows players to have their own "account", seeing only the content they have deposited themselves, like a normal bank. 
+
+### Global banks
+
+Global banks are useful for public containers. Players can see their entire content, regardless who deposited what, including gold.
+
+***
+
 ## The maps
 
 MMOMV allows you to create two styles of map : the MMO ones and the not MMO ones aka the offline maps. The offline maps are maps where the player can only see himself as well as NPCs which is useful for certain special occasions. To build an offline map you just need to use the normal map editor and then declare it in the [administration interface](https://github.com/samuelcardillo/MMORPGMaker-MV/wiki/%5BMakers%5D-Use-the-admin-interface).
