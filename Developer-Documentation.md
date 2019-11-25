@@ -220,6 +220,8 @@ Send a message to a specific party.
 
 # Core functions (client-side)
 
+**WARNING** Most of everything below this line is outdated and will not work anymore. The new developer documentation is currently being written. Meanwhile, feel free to ask for support on Discord.
+
 ## MMO_Core
 
 ```js
