@@ -30,4 +30,4 @@ If you have a question about MMOMV, it might be one of those that was already as
 
 7. I can't download RethinkDB for Windows
 
-> Please [use this link](https://download.rethinkdb.com/repository/raw/windows/rethinkdb-2.3.6.zip) to download it.
+> Please [use this link](https://download.rethinkdb.com/repository/raw/windows/rethinkdb-2.3.6.zip) to download it. You can also check out the [dedicated branch of the project](https://github.com/samuelcardillo/MMORPGMaker-MV/tree/MMOMZ/develop).
