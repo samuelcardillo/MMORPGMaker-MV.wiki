@@ -23,3 +23,11 @@ If you have a question about MMOMV, it might be one of those that was already as
 5. Can I make commercial games ?  
 
 > MMOMV is entirely unlicensed, free to use and open-source therefore, yes, you can BUT you need to make sure that other things in your game are not contradicting this such as copyrighted graphical resources or plugin. 
+
+6. Can MMOMV work on RPG Maker MZ ? 
+
+> Apparently, it can. [Check this video to see it working under MZ.](https://www.youtube.com/watch?v=opxhSfuf0-Q&ab_channel=AxelANDA). A proper tutorial is planned at how to properly make your game made with MZ work with MMOMV.
+
+7. I can't download RethinkDB for Windows
+
+> Please [use this link](https://download.rethinkdb.com/repository/raw/windows/rethinkdb-2.3.6.zip) to download it.
