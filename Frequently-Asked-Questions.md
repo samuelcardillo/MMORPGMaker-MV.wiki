@@ -26,8 +26,8 @@ If you have a question about MMOMV, it might be one of those that was already as
 
 6. Can MMOMV work on RPG Maker MZ ? 
 
-> Apparently, it can. [Check this video to see it working under MZ.](https://www.youtube.com/watch?v=opxhSfuf0-Q&ab_channel=AxelANDA). A proper tutorial is planned at how to properly make your game made with MZ work with MMOMV.
+> Apparently, it can. [Check this video to see it working under MZ.](https://www.youtube.com/watch?v=opxhSfuf0-Q&ab_channel=AxelANDA). A proper tutorial is planned at how to properly make your game made with MZ work with MMOMV. You can also check out the [dedicated branch of the project](https://github.com/samuelcardillo/MMORPGMaker-MV/tree/MMOMZ/develop).
 
 7. I can't download RethinkDB for Windows
 
-> Please [use this link](https://download.rethinkdb.com/repository/raw/windows/rethinkdb-2.3.6.zip) to download it. You can also check out the [dedicated branch of the project](https://github.com/samuelcardillo/MMORPGMaker-MV/tree/MMOMZ/develop).
+> Please [use this link](https://download.rethinkdb.com/repository/raw/windows/rethinkdb-2.3.6.zip) to download it.
