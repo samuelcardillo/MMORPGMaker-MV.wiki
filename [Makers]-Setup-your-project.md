@@ -11,7 +11,7 @@ First and foremost, you will have to download MMOMV and its sample project. You 
 Once you have the project on your computer, it is time to install the technologies that runs along MMOMV : NodeJS and RethinkDB. 
 
 1. Install [NodeJS](https://nodejs.org/en/)
-2. Install [RethinkDB](https://rethinkdb.com/docs/install/)
+2. Install [RethinkDB](https://rethinkdb.com/docs/install/) ([Use this link](https://download.rethinkdb.com/repository/raw/windows/rethinkdb-2.3.6.zip) for Windows)
 
 **Note (Windows):** Install RethinkDB in the `server` folder of MMOMV to avoid running into possible troubles.
 
