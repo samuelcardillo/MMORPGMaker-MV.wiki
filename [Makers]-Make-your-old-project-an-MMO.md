@@ -11,7 +11,8 @@ It is all about copy and pasting things but it should not be very fastidious.
 1. Move `server` and its entire content to your project root folder
 2. Move every `MMO_` files from `js/plugins/` to your project `js/plugins`
 3. Move `OrangeCustomEventCreator` and `OrangeCustomEvents` from `js/plugins` to your project `js/plugins`
-3. Move `jquery.js` and `socket.io.js` from `js/libs` to your project `js/libs`
+4. Move `jquery.js` and `socket.io.js` from `js/libs` to your project `js/libs`
+5. Move `register.html`and `register.css` to your project root folder
 
 Then, open `index.html` which should be in your project root folder and add those two lines :
 
@@ -27,6 +28,12 @@ Just before
 ```
 
 ![](https://i.ibb.co/sVN3yKS/additiontohtml.png)
+
+Once it's done, open the `register.html` and replace the domain address at this line (103) : 
+
+```html
+const domain = 'http://localhost:8097'; 
+```
 
 Note: If you have never touched your `index.html` file before, you can just replace yours by the MMOMV one.
 
