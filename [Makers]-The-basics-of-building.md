@@ -96,6 +96,13 @@ To give names to your NPCs, MMOMV comes with `MMO_Overhead` which handles the ba
 * `<Is Quest>` : Will colorize the name in yellow
 
 ***
+
+## Server-side NPCs & maps
+
+TBD (<Sync> <Summon> /npc /managemap) 
+
+
+***
 # The rules
 
 In resume, to make sure your game works correctly, you have to make sure your game :
